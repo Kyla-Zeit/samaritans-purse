@@ -80,7 +80,7 @@ const Footer = () => {
 
         <div className="border-t border-sp-cream-light/10 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
           <p className="font-body text-sp-cream-light/30 text-xs">
-            © {new Date().getFullYear()} Samaritan's Purse Canada. All rights reserved. Registered Canadian Charity.
+            Independent portfolio concept demo — not affiliated with or endorsed by Samaritan's Purse Canada. The donation form on this demo does not process payments.
           </p>
           <p className="font-body text-sp-cream-light/30 text-xs text-center md:text-right">
             CRA Registration: BN 11913 8527 RR0001 · Terms of Use · Privacy Policy · Statement of Faith

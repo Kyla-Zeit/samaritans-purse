@@ -215,7 +215,7 @@ npm run preview
 
 ## Deployment
 
-The production build is deployed through GitHub Pages:
+GitHub Actions deploys the site to GitHub Pages on every push to `main`. The workflow currently uploads the committed `dist/` folder rather than building from source, so `dist/` must be rebuilt and committed for source changes to reach the live site until the workflow is updated to run `npm ci` and `npm run build`:
 
 **https://kyla-zeit.github.io/samaritans-purse/**
 
@@ -236,7 +236,7 @@ samaritans-purse/
 │   ├── hooks/              # shared React hooks
 │   ├── lib/                # application utilities
 │   ├── pages/              # route-level pages
-│   ├── test/               # test setup / coverage
+│   ├── test/               # Vitest setup and a placeholder smoke test
 │   ├── App.tsx
 │   ├── index.css
 │   └── main.tsx
@@ -251,3 +251,7 @@ samaritans-purse/
 This is a **portfolio-scale front-end redesign/concept**, not an official Samaritan's Purse application. It demonstrates responsive content architecture, reusable React composition, nonprofit-oriented UX, interactive giving UI, animation, and static deployment.
 
 The donation experience does not connect to a payment processor, and external humanitarian-response links intentionally lead to official Samaritan's Purse resources rather than reproducing those systems inside the project.
+
+## Licence
+
+No licence is granted for reuse of this code or content. Samaritan's Purse's name, logo, and content belong to their respective owners.

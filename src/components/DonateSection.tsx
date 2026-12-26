@@ -137,8 +137,8 @@ const DonateSection = () => {
 
     setSubmitted(true);
     toast({
-      title: "Gift details saved",
-      description: "This one-page donate experience now keeps supporters on-site instead of kicking them out to another page.",
+      title: "Demo only: no gift was processed",
+      description: "This concept form does not collect payment details or process donations. Use the official Samaritan's Purse website to give.",
     });
   };
 
