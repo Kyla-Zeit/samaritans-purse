@@ -215,7 +215,7 @@ npm run preview
 
 ## Deployment
 
-GitHub Actions deploys the site to GitHub Pages on every push to `main`. The workflow currently uploads the committed `dist/` folder rather than building from source, so `dist/` must be rebuilt and committed for source changes to reach the live site until the workflow is updated to run `npm ci` and `npm run build`:
+GitHub Actions deploys the site to GitHub Pages on every push to `main`. The workflow installs dependencies, builds the site from source, and uploads the resulting `dist/` folder so `dist/` does not need to be rebuilt and committed for source changes to reach the live site now that the workflow is updated to run `npm ci` and `npm run build`:
 
 **https://kyla-zeit.github.io/samaritans-purse/**
 
