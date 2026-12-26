@@ -25,10 +25,13 @@ jobs:
         uses: actions/setup-node@v6
         with:
           node-version: 20
-          
 
       - name: Install dependencies
-        run: npm install --no-audit --no-fund
+        # package-lock.json contains resolved URLs on an internal registry
+        # that GitHub Actions cannot reach, so resolve fresh from npm.
+        run: |
+          rm -f package-lock.json
+          npm install --no-audit --no-fund
 
       - name: Build site
         run: npm run build
